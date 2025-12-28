@@ -1,5 +1,5 @@
 // Grafik_magnetic.cpp: 
-// 2023 Shustrov Igor    fork from code unknown autor
+// 2023 Shustrov Igor   Revision of the code by an unknown author.   
 
 #define _USE_MATH_DEFINES
 #define _CRT_SECURE_NO_WARNINGS
